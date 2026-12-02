@@ -12,11 +12,10 @@
     <script src="umd/UV.js"></script>
     <style>
       body { margin: 0; overflow: hidden; }
-      #uv { width: 100vw; height: 100vh; }
     </style>
   </head>
   <body>
-    <div id="uv"></div>
+    <div id="uv" class="uv"></div>
     <script>
       // Preserve the old public API: /iiif/uv/?manifest=https%3A%2F%2F…
       // UV 4 reads launch state from the URL hash.
@@ -26,6 +25,14 @@
 
       const adapter = new UV.IIIFURLAdapter(true);
       UV.init("uv", adapter.getInitialData({ embedded: true }));
+
+      const viewerElement = document.getElementById("uv");
+      const resize = () => {
+        viewerElement.style.width = `${window.innerWidth}px`;
+        viewerElement.style.height = `${window.innerHeight}px`;
+      };
+      window.addEventListener("resize", resize);
+      resize();
     </script>
   </body>
 </html>
