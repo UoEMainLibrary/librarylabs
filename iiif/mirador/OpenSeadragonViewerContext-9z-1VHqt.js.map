@@ -1,0 +1,1 @@
+{"version":3,"file":"OpenSeadragonViewerContext-9z-1VHqt.js","names":[],"sources":["../src/contexts/OpenSeadragonViewerContext.js"],"sourcesContent":["import { createContext } from 'react';\n\nconst ViewerContext = createContext(undefined);\n\nexport default ViewerContext;\n"],"mappings":";;AAEA,IAAM,IAAgB,EAAc,KAAA,CAAS"}
